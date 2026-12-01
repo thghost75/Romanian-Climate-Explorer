@@ -1,7 +1,7 @@
 {
-  "release": "climate-auto-46316096009-1",
-  "updated_at": "2026-11-29T22:21:35.745323+00:00",
-  "latest_observation": "2026-11-28",
+  "release": "climate-auto-46585273505-1",
+  "updated_at": "2026-12-01T05:59:03.871259+00:00",
+  "latest_observation": "2026-11-29",
   "station_count": 160,
   "schedule": "Daily at 03:17, 09:17, 15:17 and 21:17 UTC"
 }
