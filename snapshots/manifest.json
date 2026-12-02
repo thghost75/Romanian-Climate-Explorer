@@ -6,22 +6,22 @@
       "name": "climate.sqlite",
       "asset": "climate.sqlite.gz",
       "bytes": 2348015616,
-      "sha256": "b348c823ffa8d7ceb7c1acb0a378a0cb1bebe4314837211397f291249d279c20",
-      "compressed_bytes": 414698034
+      "sha256": "7728cb9b83414d98878239df31c47a4522c8a1266fc251bedfc5b574b9c4b493",
+      "compressed_bytes": 414692410
     },
     {
       "name": "climatology.sqlite",
       "asset": "climatology.sqlite.gz",
       "bytes": 1658163200,
-      "sha256": "505767430561037e0562ab562085502a310f780e41176a7709d52ab448155c8b",
-      "compressed_bytes": 279250913
+      "sha256": "49f4ea4cd1eb5bd5462f33cdb80cfe5af2c2d9e75c3966fc84ad58a2ba93c166",
+      "compressed_bytes": 279464161
     }
   ],
   "review_notes_sha256": "e8b46e38ba5587592662de50d1720729f3937e1e300de4b0f9ad9a9c69f7e66f",
-  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-46585273505-1",
+  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-46827833103-1",
   "refresh": {
     "changed": true,
-    "checked_at": "2026-12-01T05:59:03.871259+00:00",
+    "checked_at": "2026-12-02T07:04:02.914111+00:00",
     "latest_observation": "2026-11-29",
     "station_count": 160,
     "changed_stations": 158,
@@ -37,7 +37,7 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "419077346388293d68dfc7a72fe6f8031d2fe8311fd6c4ad6a78ea1762e627bb",
-        "downloaded_sha256": "502d6e96bec62ee2efc74c769639faca6a61ffbe766781e1c57274045f5b9fa8",
+        "downloaded_sha256": "d0ef433ca3c9ba39dc8cc9f588eb4f490ad4922706b4b5dbf69b6ab4b82f0718",
         "missing_measurement_count": 2,
         "missing_measurements": [
           {
@@ -57,7 +57,7 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "c280b29355a40ca3992681485657654242cc465da12df4f5cc919fba075234b2",
-        "downloaded_sha256": "b44f5da17fb67a09ef925bba28e8fa488c09117d9cc97c39e4c4cff8289aad43",
+        "downloaded_sha256": "2f18356c045e5b0c30dbcd543e118766a29ca541ffde5aa4e93592c36343bfce",
         "missing_measurement_count": 1,
         "missing_measurements": [
           {
