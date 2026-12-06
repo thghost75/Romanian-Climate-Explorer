@@ -6,25 +6,25 @@
       "name": "climate.sqlite",
       "asset": "climate.sqlite.gz",
       "bytes": 2349920256,
-      "sha256": "50b035f6a9571e2fc5d3d9f3247ca1b842f7937f61b186365d5f01fd6cd55e20",
-      "compressed_bytes": 414902599
+      "sha256": "ab0b8f4c02d20555f916b8b1bdef8286100124a8724b3335a48c45932ec28375",
+      "compressed_bytes": 414883647
     },
     {
       "name": "climatology.sqlite",
       "asset": "climatology.sqlite.gz",
       "bytes": 1658163200,
-      "sha256": "bbb9f1bf3d0c0b5daa9209b3cd8fb77bca41f59c27807d70d8af44c03c3d1e54",
-      "compressed_bytes": 280339366
+      "sha256": "e5dcca52529d353cb8a476da9890e7a345368c5f4f6d214010cc931a6bc50d81",
+      "compressed_bytes": 280212974
     }
   ],
   "review_notes_sha256": "e8b46e38ba5587592662de50d1720729f3937e1e300de4b0f9ad9a9c69f7e66f",
-  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-47575963177-1",
+  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-47709590901-1",
   "refresh": {
     "changed": true,
-    "checked_at": "2026-12-05T22:30:06.027276+00:00",
-    "latest_observation": "2026-12-04",
+    "checked_at": "2026-12-06T22:33:27.934672+00:00",
+    "latest_observation": "2026-12-05",
     "station_count": 160,
-    "changed_stations": 143,
+    "changed_stations": 158,
     "checked_archives": 320,
     "checked_years": [
       2025,
@@ -33,291 +33,11 @@
     "status": "updated_with_retained_archives",
     "retained_archives": [
       {
-        "station_id": "0-20000-0-15014",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "621bdf1a0503b0dba5fb22276973d3896ba233bf039e7b837f105c83a3b1876e",
-        "downloaded_sha256": "254d14a1f512d5dc6a7caae4ee31bdde30d2c67acba9f026b19ef912a185f31c",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -4.9
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.6
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15023",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "8e12c187f139fa6b3a31101e2a7e78c677f6efa3a77f329dc0cb4b9c016a09c1",
-        "downloaded_sha256": "5245b52a699ddfed750d8ea324e6d696887668d6e653236ddde7c7fbafb683c3",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -10.7
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.5
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15025",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "8d68367f5b9b030caae9857b37be5bb1427642f69a372f45900dffb8b035daf5",
-        "downloaded_sha256": "878143fa75d41bb4fb75c7a648476490b2e990d44051b8c8e3cb9384cb43e81c",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -8.0
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1041.2
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15042",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "ff8e058767c0e4655239548cadb3717fd17919d9d701ab2b0b839ea9731de1fe",
-        "downloaded_sha256": "453fdeeefc02e23106483421b5522c20a2bbebf70158b2d66f634d6914acfcfa",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -4.6
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.5
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15094",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "db6a08630d827522129a25034e780ba7daf97c4b512e172b8cc4fe58b30f3faa",
-        "downloaded_sha256": "9987b19c278a2856b444fe7bddd46db6e56e30b931b4049b4112c47d3f7ad7d3",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -7.9
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1042.6
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15099",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "e191825e67732860c88d2bf1ba291ec77c34b51f1f04a0d98ff1fc3d9864c591",
-        "downloaded_sha256": "eb9ce524b0df56eb87eb12eab5ec9513cbd92638d00e3ad18f6d5b2f2da1fd1f",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.7
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1040.3
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15165",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "e6643a41672fac2a3a2a23108561f7c591b0d7f296b5dafe08759dfb623cd7de",
-        "downloaded_sha256": "1ca59b169f47a74ba51d296c8bf804788f95ec48e5d5ede289e2898259064719",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -4.7
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.7
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15182",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "dfb65f17e70b3bf2f4db614f50b871ee173bf92c5fa2cf57b5223413af95555b",
-        "downloaded_sha256": "46de39621aef5368fb7679fe7ceb2419df3448dd9dc4658f8bd9ba41b05d5257",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.3
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1040.0
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15199",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "7cdfa8431a75071ad58d6375ed297c017afa651ba5d1e591123db986bcbc897f",
-        "downloaded_sha256": "c107a75022d52127e3b6a14fcc90a402ad81e1398410d83f1319c73d8a5246ae",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -2.8
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.7
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15206",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "d8197f265f1cd4594f5e1e094f2af2ac178c1af3126fb7b762cebc4e46869772",
-        "downloaded_sha256": "3c18a1bc2e9bda604a5cc8824db002b8e94b622c469627711fcab13656ad385d",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.9
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1040.6
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15209",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "9c01c2e21ffc2af566056a4ad663bf04ee080cb29e3e8b107983e217352e81ce",
-        "downloaded_sha256": "68c58d2ba2fc80f034834b172997ff78706b38391560e0d8d30ea7302d6e769f",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.4
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1040.3
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15260",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "fec7d6e326c33119cf0598e344d1b1bd685e8b64ad984dc786a68e6fdba1e537",
-        "downloaded_sha256": "65cbda4dddfd621c1976eb80e42303c2d24081ec67c427c5f787cb320abbce70",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.1
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1039.8
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15280",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "94000f333795a412f7f180904d1b2a4221b5b4d8e0536abcde8053b992d11bff",
-        "downloaded_sha256": "690272a54f1f0f9adcf9e6ceaa3b17da095f30aaea9a2a944855b9fcdfe73c76",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -10.4
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1044.9
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15317",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "abc9a6430db2ddc850983b8f472e4206d99fd91048db00c8f5ae8c22a5ab0f22",
-        "downloaded_sha256": "78a123c1e8980987cd9c1705cfd1b5ef70d84f5df2c377368ab29517c1f7694a",
-        "missing_measurement_count": 2,
-        "missing_measurements": [
-          {
-            "date": "2026-12-01",
-            "variable": "tmean_c",
-            "previous_value": -6.8
-          },
-          {
-            "date": "2026-12-01",
-            "variable": "pressure_msl_hpa",
-            "previous_value": 1041.0
-          }
-        ]
-      },
-      {
         "station_id": "0-20000-0-15343",
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "419077346388293d68dfc7a72fe6f8031d2fe8311fd6c4ad6a78ea1762e627bb",
-        "downloaded_sha256": "fc40b38ed97daefcff98bc35262aed6285a3d20acb9251fe1a53fbe060922e18",
+        "downloaded_sha256": "8a17c47418ff084948acc46f1c025bc74d978d1a5b1ebe74e39bbf402fadd974",
         "missing_measurement_count": 2,
         "missing_measurements": [
           {
@@ -337,28 +57,13 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "c280b29355a40ca3992681485657654242cc465da12df4f5cc919fba075234b2",
-        "downloaded_sha256": "6021b031ed07c327a07d2bd85bbbee423fe56cb0ec0e428fef728f5c2d5d2143",
+        "downloaded_sha256": "90dae01e12abc694baa48a41b8372b53e16539f8700b4fe746351a2935a8660b",
         "missing_measurement_count": 1,
         "missing_measurements": [
           {
             "date": "2026-09-24",
             "variable": "precip_mm",
             "previous_value": 0.0
-          }
-        ]
-      },
-      {
-        "station_id": "0-20000-0-15498",
-        "year": 2026,
-        "reason": "previous_measurements_missing",
-        "published_sha256": "51048df548f53e31da56e0effcd8a1929c9cbda6755e7c76220c983b619ce52e",
-        "downloaded_sha256": "6a25c3592f37c0acf38348ab2d727a9a535d2ff936b774eb4a0d5484f69b05c8",
-        "missing_measurement_count": 1,
-        "missing_measurements": [
-          {
-            "date": "2026-12-03",
-            "variable": "tmax_c",
-            "previous_value": 0.9
           }
         ]
       }
