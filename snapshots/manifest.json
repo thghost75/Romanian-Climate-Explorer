@@ -6,23 +6,23 @@
       "name": "climate.sqlite",
       "asset": "climate.sqlite.gz",
       "bytes": 2349953024,
-      "sha256": "cad9a2b766dfd0cd12112a30432d45fe5c3e30267217dc00fd98e67e086a2a37",
-      "compressed_bytes": 414924797
+      "sha256": "b93afef3ef4a6eeecbf84d46a786d7716dd458fb6a73fbc1051033d0eaa8f3ab",
+      "compressed_bytes": 414908484
     },
     {
       "name": "climatology.sqlite",
       "asset": "climatology.sqlite.gz",
       "bytes": 1658163200,
-      "sha256": "30160025fb890a72d945542956ba5e3987e69b4be8651f69b344d614a3af394b",
-      "compressed_bytes": 280723395
+      "sha256": "d6e29b433079f0160e16537d3d97944b555f8941fe15ffa80d147f71a0b9ee59",
+      "compressed_bytes": 281094096
     }
   ],
   "review_notes_sha256": "e8b46e38ba5587592662de50d1720729f3937e1e300de4b0f9ad9a9c69f7e66f",
-  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-48737617591-1",
+  "base_url": "https://github.com/thghost75/Romanian-Climate-Explorer/releases/download/climate-auto-48919061116-1",
   "refresh": {
     "changed": true,
-    "checked_at": "2026-12-11T07:49:33.999215+00:00",
-    "latest_observation": "2026-12-09",
+    "checked_at": "2026-12-12T02:38:23.295959+00:00",
+    "latest_observation": "2026-12-10",
     "station_count": 160,
     "changed_stations": 157,
     "checked_archives": 320,
@@ -37,7 +37,7 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "25142d7d89989099bc8e75d0cdfeed95e335d13d7e93b96c344dc02d5f3f4c44",
-        "downloaded_sha256": "9b98222c84d1e761294966fea63d782b35ac63ecc52f7f04448d3f532efb354a",
+        "downloaded_sha256": "95ce8fba39c093ada487e5d1a1fb93456c32da884c5837b32fea719fc18cd7ac",
         "missing_measurement_count": 1,
         "missing_measurements": [
           {
@@ -52,7 +52,7 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "419077346388293d68dfc7a72fe6f8031d2fe8311fd6c4ad6a78ea1762e627bb",
-        "downloaded_sha256": "eb8fdc663b79ee7c2304bf6cc43580bcc5e3d707239c882159e83dbe08338b96",
+        "downloaded_sha256": "5f4a4de7601d2ca5833b33436867147579bac619809b6892bb8ebd2be23adf70",
         "missing_measurement_count": 2,
         "missing_measurements": [
           {
@@ -72,7 +72,7 @@
         "year": 2026,
         "reason": "previous_measurements_missing",
         "published_sha256": "c280b29355a40ca3992681485657654242cc465da12df4f5cc919fba075234b2",
-        "downloaded_sha256": "767c458cb84e79eda707e4986e80200dfae794f03bbc251031a0ba405b4a31a2",
+        "downloaded_sha256": "fac6d18b66a57eac69ba58af12c490d03f259ca95337ccdf241faa634ba71f0e",
         "missing_measurement_count": 1,
         "missing_measurements": [
           {
